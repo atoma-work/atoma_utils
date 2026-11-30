@@ -1,5 +1,5 @@
 
----@class atoma_utils.Server.modules.Dispatch.ConfigBuilder
+---@class AtomaUtils.Server.modules.Dispatch.ConfigBuilder
 ---@field title string
 ---@field msg string
 ---@field description string

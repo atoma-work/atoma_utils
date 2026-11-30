@@ -1,17 +1,17 @@
 
----@class atoma_utils.Server.Modules.WebHook.EmbedOptions
+---@class AtomaUtils.Server.Modules.WebHook.EmbedOptions
 ---@field title? string
 ---@field description? string
 ---@field color integer -- 0xRRGGBB format (e.g. 0xff0000)
----@field fields? atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Field[]
----@field footer? atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Footer
----@field author? atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Author
----@field image? atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Image
----@field thumbnail? atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Thumbnail
+---@field fields? AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Field[]
+---@field footer? AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Footer
+---@field author? AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Author
+---@field image? AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Image
+---@field thumbnail? AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Thumbnail
 ---@field timestamp? string -- ISO8601 format recommended "2026-03-30T12:00:00Z"
 ---@field url? string -- To link the entire Embed
 
----@class atoma_utils.Server.Modules.WebHook.EmbedOptionsBuilder: atoma_utils.Server.Modules.WebHook.EmbedOptions
+---@class AtomaUtils.Server.Modules.WebHook.EmbedOptionsBuilder: AtomaUtils.Server.Modules.WebHook.EmbedOptions
 local EmbedOptionsBuilder = {}
 EmbedOptionsBuilder.__index = EmbedOptionsBuilder
 
@@ -53,7 +53,7 @@ function EmbedOptionsBuilder:setColor(color)
     return self
 end
 
----@param fields atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Field[]|nil
+---@param fields AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Field[]|nil
 ---@return self
 function EmbedOptionsBuilder:setFields(fields)
     if fields == nil then
@@ -63,7 +63,7 @@ function EmbedOptionsBuilder:setFields(fields)
     return self
 end
 
----@param footer atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Footer|nil
+---@param footer AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Footer|nil
 ---@return self
 function EmbedOptionsBuilder:setFooter(footer)
     if footer == nil then
@@ -73,7 +73,7 @@ function EmbedOptionsBuilder:setFooter(footer)
     return self
 end
 
----@param author atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Author|nil
+---@param author AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Author|nil
 ---@return self
 function EmbedOptionsBuilder:setAuthor(author)
     if author == nil then
@@ -83,7 +83,7 @@ function EmbedOptionsBuilder:setAuthor(author)
     return self
 end
 
----@param image atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Image|nil
+---@param image AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Image|nil
 ---@return self
 function EmbedOptionsBuilder:setImage(image)
     if image == nil then
@@ -93,7 +93,7 @@ function EmbedOptionsBuilder:setImage(image)
     return self
 end
 
----@param thumbnail atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Thumbnail|nil
+---@param thumbnail AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Thumbnail|nil
 ---@return self
 function EmbedOptionsBuilder:setThumbnail(thumbnail)
     if thumbnail == nil then
@@ -123,7 +123,7 @@ function EmbedOptionsBuilder:setUrl(url)
     return self
 end
 
----@return atoma_utils.Server.Modules.WebHook.EmbedOptions
+---@return AtomaUtils.Server.Modules.WebHook.EmbedOptions
 function EmbedOptionsBuilder:build()
     local finalOptions = {}
     for k, v in pairs(self) do
@@ -136,22 +136,22 @@ end
 
 return EmbedOptionsBuilder
 
----@class atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Field
+---@class AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Field
 ---@field name string
 ---@field value string
 ---@field inline? boolean
 
----@class atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Footer
+---@class AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Footer
 ---@field text string
 ---@field icon_url? string
 
----@class atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Author
+---@class AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Author
 ---@field name string
 ---@field url? string
 ---@field icon_url? string
 
----@class atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Image
+---@class AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Image
 ---@field url string
 
----@class atoma_utils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Thumbnail
+---@class AtomaUtils.Server.Modules.WebHook.WebHook.EmbedOptionsBuilder.Thumbnail
 ---@field url string

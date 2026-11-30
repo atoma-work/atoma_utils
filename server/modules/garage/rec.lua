@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local garage = apiShCfg.garage
@@ -11,18 +11,18 @@ if garage ~= garageTypes.rec then
     return
 end
 
----@type atoma_utils.Shared.Enum
+---@type AtomaUtils.Shared.Enum
 local shEnums = require "@atoma_utils.shared.sh_enum"
 local vehicleStates = shEnums.garageVehicleStates
 
----@type atoma_utils.Server.Modules.Garage
+---@type AtomaUtils.Server.Modules.Garage
 ---@diagnostic disable-next-line: missing-fields
 local REC_GARAGE = {}
 
 local rec_garage = exports.REC_Garage
 
 ---@param row table REC_Garage.Server.Manager.ServerManagerConfigBuilder.VehicleRow
----@return atoma_utils.Server.Modules.Garage.Vehicle
+---@return AtomaUtils.Server.Modules.Garage.Vehicle
 local function toVehicle(row)
     return {
         id = row.uid,
@@ -37,7 +37,7 @@ end
 
 function REC_GARAGE:getGarages()
 
-    ---@type table<string, atoma_utils.Server.Modules.Garage.GarageInfo>
+    ---@type table<string, AtomaUtils.Server.Modules.Garage.GarageInfo>
     local garages = {}
 
     for key, info in pairs(rec_garage:getGarages() or {}) do
@@ -65,7 +65,7 @@ function REC_GARAGE:getVehicles(citizenId, filter)
         end
     end
 
-    ---@type atoma_utils.Server.Modules.Garage.Vehicle[]
+    ---@type AtomaUtils.Server.Modules.Garage.Vehicle[]
     local vehicles = {}
 
     for _, row in ipairs(rec_garage:getVehicles(citizenId, "citizen") or {}) do

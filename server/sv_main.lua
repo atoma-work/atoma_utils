@@ -1,8 +1,8 @@
 
----@type atoma_utils.Shared.Events
+---@type AtomaUtils.Shared.Events
 local events = require "@atoma_utils.shared.sh_event"
 
----@type atoma_utils.Server.Api
+---@type AtomaUtils.Server.Api
 local svUtilsApi = require "@atoma_utils.server.sv_api"
 
 RegisterNetEvent(events.server.clothingSaveOutfit, function (name, clothingData)

@@ -4,7 +4,7 @@
 ---     fallback when no framework is detected, fill it in for your own framework
 ---]]
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local framework = apiShCfg.framework
@@ -18,7 +18,7 @@ if framework ~= frameworkTypes.custom then
     return
 end
 
----@type atoma_utils.Server.Modules.Framework
+---@type AtomaUtils.Server.Modules.Framework
 ---@diagnostic disable-next-line: missing-fields
 local CUSTOM = {}
 
@@ -29,7 +29,7 @@ CUSTOM.getResourceName, CUSTOM.isReady, CUSTOM.waitUntilReady = ready(nil)
 ---]]
 function CUSTOM:getPlayers()
 
-    ---@type atoma_utils.Server.Modules.Framework.GetPlayers.Return[]
+    ---@type AtomaUtils.Server.Modules.Framework.GetPlayers.Return[]
     local players = {}
 
     -- collect every player from your framework here
@@ -194,7 +194,7 @@ end
 ---]]
 function CUSTOM:getGangs()
 
-    ---@type table<string, atoma_utils.Server.Modules.Framework.GetJobs.Return>
+    ---@type table<string, AtomaUtils.Server.Modules.Framework.GetJobs.Return>
     local gangs = {}
 
     -- fill in the gang list from your framework here
@@ -208,7 +208,7 @@ end
 ---]]
 function CUSTOM:getJobs()
 
-    ---@type table<string, atoma_utils.Server.Modules.Framework.GetJobs.Return>
+    ---@type table<string, AtomaUtils.Server.Modules.Framework.GetJobs.Return>
     local jobs = {}
 
     -- fill in the job list from your framework here

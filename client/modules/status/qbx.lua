@@ -4,7 +4,7 @@
 ---     hunger / thirst / stress live in PlayerData.metadata (0 to 100, 100 is full)
 ---]]
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local framework = apiShCfg.framework
@@ -18,7 +18,7 @@ end
 
 local qbx_core = exports.qbx_core
 
----@type atoma_utils.Client.Modules.Status
+---@type AtomaUtils.Client.Modules.Status
 ---@diagnostic disable-next-line: missing-fields
 local QBOX = {}
 

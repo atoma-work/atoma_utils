@@ -4,7 +4,7 @@
 ---     ox statuses grow towards 100 as the need builds up, so hunger / thirst are flipped to "how full"
 ---]]
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local framework = apiShCfg.framework
@@ -16,7 +16,7 @@ if framework ~= frameworkTypes.ox then
     return
 end
 
----@type atoma_utils.Client.Modules.Status
+---@type AtomaUtils.Client.Modules.Status
 ---@diagnostic disable-next-line: missing-fields
 local OX = {}
 

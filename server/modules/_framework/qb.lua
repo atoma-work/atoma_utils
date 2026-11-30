@@ -3,7 +3,7 @@
 ---     Support QBCORE
 ---]]
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local framework = apiShCfg.framework
@@ -17,7 +17,7 @@ if framework ~= frameworkTypes.qb then
     return
 end
 
----@type atoma_utils.Server.Modules.Framework
+---@type AtomaUtils.Server.Modules.Framework
 ---@diagnostic disable-next-line: missing-fields
 local QB = {}
 
@@ -27,7 +27,7 @@ QB.getResourceName, QB.isReady, QB.waitUntilReady = ready("qb-core")
 --- map a qb-core Player onto the PlayerData shape
 ---]]
 ---@param player table
----@return atoma_utils.Server.Modules.Framework.GetPlayers.Return.PlayerData
+---@return AtomaUtils.Server.Modules.Framework.GetPlayers.Return.PlayerData
 local function toPlayerData(player)
     local playerData = player.PlayerData or {}
     local charinfo = playerData.charinfo or {}
@@ -60,7 +60,7 @@ function QB:getPlayers()
     ---@type table<integer, table>
     local qbPlayers = exports["qb-core"]:GetCoreObject().Functions.GetQBPlayers() or {}
 
-    ---@type atoma_utils.Server.Modules.Framework.GetPlayers.Return[]
+    ---@type AtomaUtils.Server.Modules.Framework.GetPlayers.Return[]
     local players = {}
     for _, player in pairs(qbPlayers) do
         players[#players+1] = {
@@ -122,7 +122,7 @@ function QB:getMoneys(playerId)
         return nil
     end
 
-    ---@type table<atoma_utils.Server.Modules.Framework.MoneyTypes, integer>
+    ---@type table<AtomaUtils.Server.Modules.Framework.MoneyTypes, integer>
     local moneys = {}
     for moneyType, amount in pairs(money) do
         if type(amount) == "number" then
@@ -229,7 +229,7 @@ end
 ---]]
 function QB:getJobs()
 
-    ---@type table<string, atoma_utils.Server.Modules.Framework.GetJobs.Return>
+    ---@type table<string, AtomaUtils.Server.Modules.Framework.GetJobs.Return>
     local jobs = {}
 
     ---@type table<string, table>|nil
@@ -293,7 +293,7 @@ end
 ---]]
 function QB:getGangs()
 
-    ---@type table<string, atoma_utils.Server.Modules.Framework.GetJobs.Return>
+    ---@type table<string, AtomaUtils.Server.Modules.Framework.GetJobs.Return>
     local gangs = {}
 
     ---@type table<string, table>|nil
@@ -385,7 +385,7 @@ end
 function QB:setOnMoneyChange(onMoneyChange)
 
     ---@param src integer
-    ---@param moneyType atoma_utils.Server.Modules.Framework.MoneyTypes
+    ---@param moneyType AtomaUtils.Server.Modules.Framework.MoneyTypes
     ---@param amount integer
     ---@param actionType "add" | "remove" | "set"
     ---@param reason? string

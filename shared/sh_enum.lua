@@ -1,20 +1,20 @@
 
----@class atoma_utils.Shared.Enum
+---@class AtomaUtils.Shared.Enum
 local enum = {}
 
----@enum atoma_utils.Shared.Enum.Status
+---@enum AtomaUtils.Shared.Enum.Status
 enum.status = {
     default = "default",
 }
 
----@enum atoma_utils.Shared.Enum.PlaceEntityTypes
+---@enum AtomaUtils.Shared.Enum.PlaceEntityTypes
 enum.placeentityTypes = {
     object = "object",
     ped = "ped",
     vehicle = "vehicle",
 }
 
----@enum atoma_utils.Shared.Enum.GarageVehicleStates
+---@enum AtomaUtils.Shared.Enum.GarageVehicleStates
 enum.garageVehicleStates = {
     out = "out",
     stored = "stored",

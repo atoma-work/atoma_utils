@@ -1,8 +1,8 @@
 
----@type atoma_utils.Server.Config
+---@type AtomaUtils.Server.Config
 local shCfg = require "@atoma_utils.config.sh_config"
 
----@class atoma_utils.Client.Utils
+---@class AtomaUtils.Client.Utils
 local utils = {}
 
 

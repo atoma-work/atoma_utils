@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local bankType = apiShCfg.bank
@@ -13,7 +13,7 @@ end
 
 local tgg_Banking = exports["tgg-banking"]
 
----@type atoma_utils.Server.Modules.Bank
+---@type AtomaUtils.Server.Modules.Bank
 ---@diagnostic disable-next-line: missing-fields
 local TGG_BANKING = {}
 

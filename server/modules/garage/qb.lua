@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local garage = apiShCfg.garage
@@ -11,11 +11,11 @@ if garage ~= garageTypes.qb then
     return
 end
 
----@type atoma_utils.Shared.Enum
+---@type AtomaUtils.Shared.Enum
 local shEnums = require "@atoma_utils.shared.sh_enum"
 local vehicleStates = shEnums.garageVehicleStates
 
----@type atoma_utils.Server.Modules.Garage
+---@type AtomaUtils.Server.Modules.Garage
 ---@diagnostic disable-next-line: missing-fields
 local QB_GARAGE = {}
 
@@ -43,7 +43,7 @@ local function qbTrim(value)
 end
 
 ---@param record table player_vehicles row
----@return atoma_utils.Server.Modules.Garage.Vehicle
+---@return AtomaUtils.Server.Modules.Garage.Vehicle
 local function toVehicle(record)
     return {
         id = record.id,
@@ -85,7 +85,7 @@ end
 -- depot is the impound lot, gang / job garages are shared and the rest are personal
 function QB_GARAGE:getGarages()
 
-    ---@type table<string, atoma_utils.Server.Modules.Garage.GarageInfo>
+    ---@type table<string, AtomaUtils.Server.Modules.Garage.GarageInfo>
     local garages = {}
 
     for _, record in ipairs(exports["qb-garages"]:getAllGarages() or {}) do
@@ -130,7 +130,7 @@ function QB_GARAGE:getVehicles(citizenId, filter)
         query = query .. (" AND `state` IN (%s)"):format(table.concat(placeholders, ", "))
     end
 
-    ---@type atoma_utils.Server.Modules.Garage.Vehicle[]
+    ---@type AtomaUtils.Server.Modules.Garage.Vehicle[]
     local vehicles = {}
 
     for _, record in ipairs(oxmysql:query_async(query, params) or {}) do

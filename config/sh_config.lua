@@ -1,5 +1,5 @@
 
----@class atoma_utils.Shared.Config
+---@class AtomaUtils.Shared.Config
 local config = {}
 
 

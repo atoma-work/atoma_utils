@@ -3,7 +3,7 @@
 ---     Support ESX
 ---]]
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local framework = apiShCfg.framework
@@ -15,7 +15,7 @@ if framework ~= frameworkTypes.esx then
     return
 end
 
----@type atoma_utils.Client.Modules.Framework
+---@type AtomaUtils.Client.Modules.Framework
 ---@diagnostic disable-next-line: missing-fields
 local ESX = {}
 

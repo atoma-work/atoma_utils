@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local framework = apiShCfg.framework
@@ -13,7 +13,7 @@ if inventory ~= invTypes.qb then
     return
 end
 
----@type atoma_utils.Server.Modules.Inventory
+---@type AtomaUtils.Server.Modules.Inventory
 ---@diagnostic disable-next-line: missing-fields
 local QB_INVENTORY = {}
 
@@ -125,11 +125,11 @@ function QB_INVENTORY:getItem(inv, item, metaData)
     local filter = assertMetaData(metaData)
 
     ---@param name string
-    ---@return atoma_utils.Server.Modules.Inventory.GetItem.Return
+    ---@return AtomaUtils.Server.Modules.Inventory.GetItem.Return
     local function count(name)
         local shared = getSharedItem(name)
 
-        ---@type atoma_utils.Server.Modules.Inventory.GetItem.Return
+        ---@type AtomaUtils.Server.Modules.Inventory.GetItem.Return
         local result = {
             name = name,
             count = 0,
@@ -168,7 +168,7 @@ function QB_INVENTORY:getItem(inv, item, metaData)
         return count(item)
     end
 
-    ---@type atoma_utils.Server.Modules.Inventory.GetItem.Return[]
+    ---@type AtomaUtils.Server.Modules.Inventory.GetItem.Return[]
     local results = {}
     for _, name in ipairs(toNameList(item)) do
         results[#results+1] = count(name)

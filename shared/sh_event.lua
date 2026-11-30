@@ -1,11 +1,11 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 
 ---@type string
 local prefix = GetCurrentResourceName()
 
----@class atoma_utils.Shared.Events
+---@class AtomaUtils.Shared.Events
 local events = {
 
     client = {

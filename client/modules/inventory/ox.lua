@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local inventory = apiShCfg.inventory
@@ -11,7 +11,7 @@ if inventory ~= invTypes.ox then
     return
 end
 
----@type atoma_utils.Client.Modules.Inventory
+---@type AtomaUtils.Client.Modules.Inventory
 ---@diagnostic disable-next-line: missing-fields
 local OX_INVENTORY = {}
 

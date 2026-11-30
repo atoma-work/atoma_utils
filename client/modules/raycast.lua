@@ -1,6 +1,6 @@
 
----@class atoma_utils.Client.Modules.Raycast
----@field result atoma_utils.Client.Modules.Raycast.Result
+---@class AtomaUtils.Client.Modules.Raycast
+---@field result AtomaUtils.Client.Modules.Raycast.Result
 ---@field drawBoundingBox boolean
 ---@field isActive boolean
 local Raycast = {}
@@ -170,7 +170,7 @@ function Raycast:toggle(active)
     return true
 end
 
----@return atoma_utils.Client.Modules.Raycast.Result
+---@return AtomaUtils.Client.Modules.Raycast.Result
 function Raycast:getResult()
     return self.result
 end
@@ -185,7 +185,7 @@ end
 
 return Raycast
 
----@class atoma_utils.Client.Modules.Raycast.Result
+---@class AtomaUtils.Client.Modules.Raycast.Result
 ---@field hit boolean
 ---@field endCoords vector3
 ---@field normal vector3

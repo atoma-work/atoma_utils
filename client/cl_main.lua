@@ -1,8 +1,8 @@
 
----@type atoma_utils.Shared.Events
+---@type AtomaUtils.Shared.Events
 local events = require "@atoma_utils.shared.sh_event"
 
----@type atoma_utils.Client.Api
+---@type AtomaUtils.Client.Api
 local clUtilsApi = require "@atoma_utils.client.cl_api"
 
 RegisterNetEvent(events.client.kill, function (...)

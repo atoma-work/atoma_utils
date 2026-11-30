@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local dispatch = apiShCfg.dispatch
@@ -11,7 +11,7 @@ if dispatch ~= dispatchTypes.rec then
     return
 end
 
----@type atoma_utils.Server.Modules.Dispatch
+---@type AtomaUtils.Server.Modules.Dispatch
 ---@diagnostic disable-next-line: missing-fields
 local REC_DISPATCH = {}
 

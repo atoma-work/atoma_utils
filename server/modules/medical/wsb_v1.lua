@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local medical = apiShCfg.medical
@@ -7,7 +7,7 @@ local medical = apiShCfg.medical
 local apiShEnums = shApi.Enums
 local medicalTypes = apiShEnums.MedicalTypes
 
----@type atoma_utils.Shared.Events
+---@type AtomaUtils.Shared.Events
 local events = require "@atoma_utils.shared.sh_event"
 
 if medical ~= medicalTypes.wsb_v1 then
@@ -18,7 +18,7 @@ local wasabi_ambulance = exports.wasabi_ambulance
 
 local hasWarnedIsDead = false
 
----@type atoma_utils.Server.Modules.Medical
+---@type AtomaUtils.Server.Modules.Medical
 ---@diagnostic disable-next-line: missing-fields
 local WSB_MEDICALV1 = {}
 

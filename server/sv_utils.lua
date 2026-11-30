@@ -1,11 +1,11 @@
 
----@type atoma_lib.Server.API, atoma_lib.Shared.API
+---@type AtomaLib.Server.API, AtomaLib.Shared.API
 local svApi, shApi = require "@atoma_lib.server.sv_api", require "@atoma_lib.shared.sh_api"
 
----@type atoma_utils.Shared.Config, atoma_utils.Server.Config
+---@type AtomaUtils.Shared.Config, AtomaUtils.Server.Config
 local shCfg, svCfg = require "@atoma_utils.config.sh_config", require "@atoma_utils.config.sv_config"
 
----@class atoma_utils.Server.Utils
+---@class AtomaUtils.Server.Utils
 local utils = {}
 
 

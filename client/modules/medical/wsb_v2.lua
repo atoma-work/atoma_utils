@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local medical = apiShCfg.medical
@@ -13,7 +13,7 @@ end
 
 local wasabi_ambulance_v2 = exports.wasabi_ambulance_v2
 
----@type atoma_utils.Client.Modules.Medical
+---@type AtomaUtils.Client.Modules.Medical
 ---@diagnostic disable-next-line: missing-fields
 local WSBV2_MEDICAL = {}
 

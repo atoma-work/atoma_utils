@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local medical = apiShCfg.medical
@@ -7,7 +7,7 @@ local medical = apiShCfg.medical
 local apiShEnums = shApi.Enums
 local medicalTypes = apiShEnums.MedicalTypes
 
----@type atoma_utils.Shared.Events
+---@type AtomaUtils.Shared.Events
 local events = require "@atoma_utils.shared.sh_event"
 
 if medical ~= medicalTypes.qbx then
@@ -17,7 +17,7 @@ end
 -- qbx_medical replicates its death state on the player state bag
 local deathStateBag = "qbx_medical:deathState"
 
----@enum atoma_utils.Server.Modules.Medical.DeathStates
+---@enum AtomaUtils.Server.Modules.Medical.DeathStates
 local deathStates = {
     alive = 1,
     lastStand = 2,
@@ -28,7 +28,7 @@ local deathStates = {
 ---     Read the replicated death state, alive when the player has none yet
 ---]]
 ---@param playerId integer
----@return atoma_utils.Server.Modules.Medical.DeathStates
+---@return AtomaUtils.Server.Modules.Medical.DeathStates
 local function getDeathState(playerId)
 
     -- exists check
@@ -44,7 +44,7 @@ local function getDeathState(playerId)
     return deathState
 end
 
----@type atoma_utils.Server.Modules.Medical
+---@type AtomaUtils.Server.Modules.Medical
 ---@diagnostic disable-next-line: missing-fields
 local QBX_MEDICAL = {}
 

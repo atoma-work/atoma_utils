@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local garage = apiShCfg.garage
@@ -11,11 +11,11 @@ if garage ~= garageTypes.qbx then
     return
 end
 
----@type atoma_utils.Shared.Enum
+---@type AtomaUtils.Shared.Enum
 local shEnums = require "@atoma_utils.shared.sh_enum"
 local vehicleStates = shEnums.garageVehicleStates
 
----@type atoma_utils.Server.Modules.Garage
+---@type AtomaUtils.Server.Modules.Garage
 ---@diagnostic disable-next-line: missing-fields
 local QBX_GARAGE = {}
 
@@ -37,7 +37,7 @@ local qbxToState = {
 }
 
 ---@param playerVehicle table qbx_vehicles PlayerVehicle
----@return atoma_utils.Server.Modules.Garage.Vehicle
+---@return AtomaUtils.Server.Modules.Garage.Vehicle
 local function toVehicle(playerVehicle)
     local props = playerVehicle.props or {}
 
@@ -76,7 +76,7 @@ end
 
 function QBX_GARAGE:getGarages()
 
-    ---@type table<string, atoma_utils.Server.Modules.Garage.GarageInfo>
+    ---@type table<string, AtomaUtils.Server.Modules.Garage.GarageInfo>
     local garages = {}
 
     for key, config in pairs(qbx_garages:GetGarages() or {}) do
@@ -113,7 +113,7 @@ function QBX_GARAGE:getVehicles(citizenId, filter)
         end
     end
 
-    ---@type atoma_utils.Server.Modules.Garage.Vehicle[]
+    ---@type AtomaUtils.Server.Modules.Garage.Vehicle[]
     local vehicles = {}
 
     for _, playerVehicle in ipairs(qbx_vehicles:GetPlayerVehicles({

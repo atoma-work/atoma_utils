@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local notify = apiShCfg.notify
@@ -11,7 +11,7 @@ if notify ~= notifyTypes.ox then
     return
 end
 
----@type atoma_utils.Server.Modules.Notify
+---@type AtomaUtils.Server.Modules.Notify
 ---@diagnostic disable-next-line: missing-fields
 local OX_NOTIFY = {}
 

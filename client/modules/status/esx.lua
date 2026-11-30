@@ -4,7 +4,7 @@
 ---     esx_status keeps the values (0 to 1000000), the percent is what the HUD wants
 ---]]
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local framework = apiShCfg.framework
@@ -16,7 +16,7 @@ if framework ~= frameworkTypes.esx then
     return
 end
 
----@type atoma_utils.Client.Modules.Status
+---@type AtomaUtils.Client.Modules.Status
 ---@diagnostic disable-next-line: missing-fields
 local ESX = {}
 

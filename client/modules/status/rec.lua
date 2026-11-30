@@ -4,7 +4,7 @@
 ---     read from the player metadata, a missing key hides the gauge
 ---]]
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local framework = apiShCfg.framework
@@ -18,7 +18,7 @@ end
 
 local REC_Core = exports.REC_Core
 
----@type atoma_utils.Client.Modules.Status
+---@type AtomaUtils.Client.Modules.Status
 ---@diagnostic disable-next-line: missing-fields
 local REC = {}
 

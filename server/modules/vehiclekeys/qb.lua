@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local vehiclekeys = apiShCfg.vehiclekeys
@@ -15,7 +15,7 @@ local function qbTrim(value)
     return string.gsub(value, '^%s*(.-)%s*$', '%1')
 end
 
----@type atoma_utils.Server.Modules.VehicleKeys
+---@type AtomaUtils.Server.Modules.VehicleKeys
 ---@diagnostic disable-next-line: missing-fields
 local QB_VEHICLEKEYS = {}
 

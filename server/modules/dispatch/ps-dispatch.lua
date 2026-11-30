@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local dispatch = apiShCfg.dispatch
@@ -11,11 +11,11 @@ if dispatch ~= dispatchTypes.ps then
     return
 end
 
----@type atoma_utils.Server.Modules.Dispatch
+---@type AtomaUtils.Server.Modules.Dispatch
 ---@diagnostic disable-next-line: missing-fields
 local DISPATCH_PS_DISPATCH = {}
 
----@type atoma_utils.Server.Modules.Framework
+---@type AtomaUtils.Server.Modules.Framework
 local framework = require ("@atoma_utils.server.modules._framework." .. apiShCfg.framework)
 
 ---[[

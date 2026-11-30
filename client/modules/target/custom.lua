@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local target = apiShCfg.target
@@ -11,7 +11,7 @@ if target ~= medicalTypes.custom then
     return
 end
 
----@type atoma_utils.Client.Modules.Target
+---@type AtomaUtils.Client.Modules.Target
 ---@diagnostic disable-next-line: missing-fields
 local CUSTOM_TARGET = {}
 

@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local garage = apiShCfg.garage
@@ -11,7 +11,7 @@ if garage ~= garageTypes.custom then
     return
 end
 
----@type atoma_utils.Server.Modules.Garage
+---@type AtomaUtils.Server.Modules.Garage
 ---@diagnostic disable-next-line: missing-fields
 local CUSTOM_GARAGE = {}
 

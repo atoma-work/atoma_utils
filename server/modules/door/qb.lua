@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local doorType = apiShCfg.door
@@ -54,7 +54,7 @@ local function toDoor(key, data)
     return door
 end
 
----@type atoma_utils.Server.Modules.Door
+---@type AtomaUtils.Server.Modules.Door
 ---@diagnostic disable-next-line: missing-fields
 local QB_DOOR = {}
 

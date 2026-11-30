@@ -1,5 +1,5 @@
 
----@type atoma_utils.Client.Api
+---@type AtomaUtils.Client.Api
 local clUtilsApi = require "@atoma_utils.client.cl_api"
 
 RegisterCommand("raycast", function ()

@@ -1,20 +1,20 @@
 
----@type atoma_lib.Client.API, atoma_lib.Shared.API
+---@type AtomaLib.Client.API, AtomaLib.Shared.API
 local clApi, shApi = require "@atoma_lib.client.cl_api", require "@atoma_lib.shared.sh_api"
 
----@type atoma_utils.Shared.Enum
+---@type AtomaUtils.Shared.Enum
 local shEnum = require "@atoma_utils.shared.sh_enum"
 local placeEntityTypes = shEnum.placeentityTypes
 
----@type atoma_utils.Client.Modules.Raycast
+---@type AtomaUtils.Client.Modules.Raycast
 local RayCast = require "@atoma_utils.client.modules.raycast"
 
----@class atoma_utils.Client.Modules.Dev.EntityPlacer
----@field info atoma_utils.Client.Modules.Dev.EntityPlacerConfig
+---@class AtomaUtils.Client.Modules.Dev.EntityPlacer
+---@field info AtomaUtils.Client.Modules.Dev.EntityPlacerConfig
 local EntityPlacer = {}
 EntityPlacer.__index = EntityPlacer
 
----@param config atoma_utils.Client.Modules.Dev.EntityPlacerConfig
+---@param config AtomaUtils.Client.Modules.Dev.EntityPlacerConfig
 ---@return self
 function EntityPlacer:new(config)
     local instance = setmetatable({}, self)
@@ -189,7 +189,7 @@ function EntityPlacer:togglePlaceMode()
     end)()
 end
 
----@return table<integer, atoma_utils.Client.Modules.Dev.EntityPlacerConfig.PlacedEntity>
+---@return table<integer, AtomaUtils.Client.Modules.Dev.EntityPlacerConfig.PlacedEntity>
 function EntityPlacer:getPlacedEntities()
     return self.info.placedEntities
 end
@@ -206,7 +206,7 @@ function EntityPlacer:getIsActive()
     return self.info.isActive
 end
 
----@return atoma_lib.Client.Class.Object.Object
+---@return AtomaLib.Client.Class.Object.Object
 function EntityPlacer:getCurrentEntity()
     return self.info.currentEntity
 end
@@ -225,7 +225,7 @@ function EntityPlacer:getRayCastResult()
     return RayCast:getResult()
 end
 
----@param metadata atoma_utils.Client.Modules.Dev.EntityPlacerConfig.PlacedEntity
+---@param metadata AtomaUtils.Client.Modules.Dev.EntityPlacerConfig.PlacedEntity
 function EntityPlacer:addPlacedEntity(metadata)
     self.info.placedEntities[#self.info.placedEntities+1] = metadata
 end

@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local medical = apiShCfg.medical
@@ -11,7 +11,7 @@ if medical ~= medicalTypes.qb then
     return
 end
 
----@type atoma_utils.Client.Modules.Medical
+---@type AtomaUtils.Client.Modules.Medical
 ---@diagnostic disable-next-line: missing-fields
 local QB_MEDICAL = {}
 

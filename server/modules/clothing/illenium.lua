@@ -1,5 +1,5 @@
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local clothing = apiShCfg.clothing
@@ -11,10 +11,10 @@ if clothing ~= clothingTypes.illenium then
     return
 end
 
----@type atoma_utils.Shared.Events
+---@type AtomaUtils.Shared.Events
 local events = require "@atoma_utils.shared.sh_event"
 
----@type atoma_utils.Server.Modules.Clothing
+---@type AtomaUtils.Server.Modules.Clothing
 ---@diagnostic disable-next-line: missing-fields
 local ILLENIUM_CLOTHING = {}
 

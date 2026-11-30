@@ -1,5 +1,5 @@
 
----@class atoma_utils.Server.Modules.WebHook.WebHook
+---@class AtomaUtils.Server.Modules.WebHook.WebHook
 ---@field url string
 ---@field userName string
 ---@field avatarUrl? string
@@ -59,7 +59,7 @@ function WebHook:send(content)
 end
 
 ---Send in Embed format
----@param embedData atoma_utils.Server.Modules.WebHook.EmbedOptions
+---@param embedData AtomaUtils.Server.Modules.WebHook.EmbedOptions
 ---@return boolean
 function WebHook:sendEmbed(embedData)
     if not embedData or type(embedData) ~= "table" then
@@ -87,7 +87,7 @@ end
 ---     Send a Components V2 message (IS_COMPONENTS_V2 flag, no content and no embeds)
 ---     A webhook needs ?with_components=true on its URL for Discord to accept components.
 ---]]
----@param components atoma_utils.Server.Modules.WebHook.ComponentsBuilder|table[]
+---@param components AtomaUtils.Server.Modules.WebHook.ComponentsBuilder|table[]
 ---@return boolean
 function WebHook:sendComponents(components)
 
@@ -108,7 +108,7 @@ function WebHook:sendComponents(components)
 end
 
 ---@private
----@param options atoma_utils.Server.Modules.WebHook.WebHook.WebhookOptions
+---@param options AtomaUtils.Server.Modules.WebHook.WebHook.WebhookOptions
 ---@return boolean
 function WebHook:_send(options, ...)
     options = options or {}
@@ -148,12 +148,12 @@ function WebHook:_send(options, ...)
     return true
 end
 
----@class atoma_utils.Server.Modules.WebHook.WebHook.WebhookOptions
+---@class AtomaUtils.Server.Modules.WebHook.WebHook.WebhookOptions
 ---@field content? string
 ---@field username? string
 ---@field avatar_url? string
 ---@field tts? boolean
----@field embeds? atoma_utils.Server.Modules.WebHook.EmbedOptions[]
+---@field embeds? AtomaUtils.Server.Modules.WebHook.EmbedOptions[]
 ---@field flags? integer
 ---@field components? table[]
 

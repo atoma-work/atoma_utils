@@ -1,5 +1,5 @@
 
----@type atoma_utils.Locales
+---@type AtomaUtils.Locales
 return {
 
     

@@ -1,5 +1,5 @@
 
----@type atoma_lib.Client.API, atoma_lib.Shared.API
+---@type AtomaLib.Client.API, AtomaLib.Shared.API
 local clApi, shApi = require "@atoma_lib.client.cl_api", require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local target = apiShCfg.target
@@ -11,7 +11,7 @@ if target ~= medicalTypes.ox then
     return
 end
 
----@type atoma_utils.Client.Modules.Target
+---@type AtomaUtils.Client.Modules.Target
 ---@diagnostic disable-next-line: missing-fields
 local OX_TARGET = {}
 

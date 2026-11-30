@@ -3,7 +3,7 @@
 ---     Support OX_CORE
 ---]]
 
----@type atoma_lib.Shared.API
+---@type AtomaLib.Shared.API
 local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local framework = apiShCfg.framework
@@ -17,7 +17,7 @@ if framework ~= frameworkTypes.ox then
     return
 end
 
----@type atoma_utils.Server.Modules.Framework
+---@type AtomaUtils.Server.Modules.Framework
 ---@diagnostic disable-next-line: missing-fields
 local OX = {}
 
@@ -37,7 +37,7 @@ end
 --- activeGroup wins, otherwise the first group found is used
 ---]]
 ---@param playerId integer
----@return atoma_utils.Server.Modules.Framework.GetPlayers.Return.PlayerData.Job
+---@return AtomaUtils.Server.Modules.Framework.GetPlayers.Return.PlayerData.Job
 local function getJobFromGroups(playerId)
 
     ---@type table<string, integer>
@@ -78,7 +78,7 @@ function OX:getPlayers()
     ---@type table[]
     local oxPlayers = ox_core:GetPlayers() or {}
 
-    ---@type atoma_utils.Server.Modules.Framework.GetPlayers.Return[]
+    ---@type AtomaUtils.Server.Modules.Framework.GetPlayers.Return[]
     local players = {}
     for _, v in pairs(oxPlayers) do
 
@@ -128,7 +128,7 @@ function OX:getPlayerData(playerId)
     ---@type string|nil
     local lastName = ox_core:CallPlayer(playerId, "get", "lastName")
 
-    ---@type atoma_utils.Server.Modules.Framework.GetPlayers.Return.PlayerData
+    ---@type AtomaUtils.Server.Modules.Framework.GetPlayers.Return.PlayerData
     return {
         source = player.source,
         citizenId = tostring(player.stateId),
@@ -303,7 +303,7 @@ function OX:getJobs()
     ---@type string[]
     local names = ox_core:GetGroupsByType("job") or {}
 
-    ---@type table<string, atoma_utils.Server.Modules.Framework.GetJobs.Return>
+    ---@type table<string, AtomaUtils.Server.Modules.Framework.GetJobs.Return>
     local jobs = {}
     for _, name in ipairs(names) do
         local group = getGroup(name)
@@ -369,7 +369,7 @@ function OX:getGangs()
     ---@type string[]
     local names = ox_core:GetGroupsByType("gang") or {}
 
-    ---@type table<string, atoma_utils.Server.Modules.Framework.GetJobs.Return>
+    ---@type table<string, AtomaUtils.Server.Modules.Framework.GetJobs.Return>
     local gangs = {}
     for _, name in ipairs(names) do
         local group = getGroup(name)

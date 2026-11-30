@@ -1,5 +1,5 @@
 
----@class atoma_utils.Client.Modules.Target.TargetOptionsConfig
+---@class AtomaUtils.Client.Modules.Target.TargetOptionsConfig
 ---@field label string
 ---@field distance? number
 ---@field icon? string
@@ -9,7 +9,7 @@
 ---@field onSelect? fun(...)
 ---@field debugMode boolean
 
----@class atoma_utils.Client.Modules.Target.TargetOptionsConfigBuilder: atoma_utils.Client.Modules.Target.TargetOptionsConfig
+---@class AtomaUtils.Client.Modules.Target.TargetOptionsConfigBuilder: AtomaUtils.Client.Modules.Target.TargetOptionsConfig
 local TargetOptionsConfigBuilder = {}
 TargetOptionsConfigBuilder.__index = TargetOptionsConfigBuilder
 
