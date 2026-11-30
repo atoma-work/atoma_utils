@@ -1,6 +1,6 @@
 
----@type REC_Library.Shared.API
-local shApi = require "@REC_Library.shared.sh_api"
+---@type atoma_lib.Shared.API
+local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local clothing = apiShCfg.clothing
 
@@ -20,7 +20,7 @@ local function isStarted()
     return GetResourceState("REC_Clothing") == "started"
 end
 
----@type REC_Utils.Client.Modules.Clothing
+---@type atoma_utils.Client.Modules.Clothing
 ---@diagnostic disable-next-line: missing-fields
 local REC_CLOTHING = {}
 

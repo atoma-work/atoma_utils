@@ -1,6 +1,6 @@
 
----@type REC_Library.Shared.API
-local shApi = require "@REC_Library.shared.sh_api"
+---@type atoma_lib.Shared.API
+local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local dispatch = apiShCfg.dispatch
 
@@ -11,12 +11,12 @@ if dispatch ~= dispatchTypes.ps then
     return
 end
 
----@type REC_Utils.Server.Modules.Dispatch
+---@type atoma_utils.Server.Modules.Dispatch
 ---@diagnostic disable-next-line: missing-fields
 local DISPATCH_PS_DISPATCH = {}
 
----@type REC_Utils.Server.Modules.Framework
-local framework = require ("@REC_Utils.server.modules._framework." .. apiShCfg.framework)
+---@type atoma_utils.Server.Modules.Framework
+local framework = require ("@atoma_utils.server.modules._framework." .. apiShCfg.framework)
 
 ---[[
 ---     ps-dispatch:server:notify reads a client source and fails on a server trigger

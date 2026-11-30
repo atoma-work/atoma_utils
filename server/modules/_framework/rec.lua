@@ -3,12 +3,12 @@
 ---     Support REC_Core
 ---]]
 
----@type REC_Library.Shared.API
-local shApi = require "@REC_Library.shared.sh_api"
+---@type atoma_lib.Shared.API
+local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local framework = apiShCfg.framework
 
-local ready = require "@REC_Utils.server.modules._framework._ready"
+local ready = require "@atoma_utils.server.modules._framework._ready"
 
 local apiShEnums = shApi.Enums
 local frameworkTypes = apiShEnums.FrameworkTypes
@@ -17,7 +17,7 @@ if framework ~= frameworkTypes.rec then
     return
 end
 
----@type REC_Utils.Server.Modules.Framework
+---@type atoma_utils.Server.Modules.Framework
 ---@diagnostic disable-next-line: missing-fields
 local REC = {}
 
@@ -29,10 +29,10 @@ local recCore = exports.REC_Core
 ---     REC_Core snapshot -> the shape every adapter returns
 ---]]
 ---@param character REC_Core.Server.Character
----@return REC_Utils.Server.Modules.Framework.GetPlayers.Return.PlayerData
+---@return atoma_utils.Server.Modules.Framework.GetPlayers.Return.PlayerData
 local function toPlayerData(character)
 
-    ---@type REC_Utils.Server.Modules.Framework.GetPlayers.Return.PlayerData
+    ---@type atoma_utils.Server.Modules.Framework.GetPlayers.Return.PlayerData
     return {
         source = character.playerId,
         citizenId = character.citizenId,
@@ -56,7 +56,7 @@ function REC:getPlayers()
     ---@type REC_Core.Server.Character[]
     local characters = recCore:getPlayers() or {}
 
-    ---@type REC_Utils.Server.Modules.Framework.GetPlayers.Return[]
+    ---@type atoma_utils.Server.Modules.Framework.GetPlayers.Return[]
     local players = {}
 
     for _, character in ipairs(characters) do
@@ -145,7 +145,7 @@ function REC:getJobs()
     ---@type table<string, REC_Core.Shared.Groups.Label>
     local jobs = recCore:getJobs() or {}
 
-    ---@type table<string, REC_Utils.Server.Modules.Framework.GetJobs.Return>
+    ---@type table<string, atoma_utils.Server.Modules.Framework.GetJobs.Return>
     local result = {}
 
     for name, job in pairs(jobs) do
@@ -171,7 +171,7 @@ function REC:getGangs()
     ---@type table<string, REC_Core.Shared.Groups.Label>
     local gangs = recCore:getGangs() or {}
 
-    ---@type table<string, REC_Utils.Server.Modules.Framework.GetJobs.Return>
+    ---@type table<string, atoma_utils.Server.Modules.Framework.GetJobs.Return>
     local result = {}
 
     for name, gang in pairs(gangs) do

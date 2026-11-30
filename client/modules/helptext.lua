@@ -1,5 +1,5 @@
 
----@class REC_Utils.Client.Modules.HelpText
+---@class atoma_utils.Client.Modules.HelpText
 local HelpText = {}
 
 ---Draw

@@ -1,6 +1,6 @@
 
----@type REC_Library.Shared.API
-local shApi = require "@REC_Library.shared.sh_api"
+---@type atoma_lib.Shared.API
+local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local doorType = apiShCfg.door
 
@@ -11,7 +11,7 @@ if doorType ~= doorTypes.custom then
     return
 end
 
----@type REC_Utils.Server.Modules.Door
+---@type atoma_utils.Server.Modules.Door
 ---@diagnostic disable-next-line: missing-fields
 local CUSTOM_DOOR = {}
 

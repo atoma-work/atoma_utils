@@ -18,11 +18,11 @@ author 'Ⓒ RE:CORD | @Nazu'
 description 'Ⓒ RE:CORD Utils'
 
 dependencies {
-    'REC_Library',
+    'atoma_lib',
 }
 
 shared_script {
-    '@REC_Library/init.lua',
+    '@atoma_lib/init.lua',
     'config/sh_config.lua',
     'locales/*.lua',
     'shared/*.lua',

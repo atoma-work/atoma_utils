@@ -1,6 +1,6 @@
 
----@type REC_Library.Shared.API
-local shApi = require "@REC_Library.shared.sh_api"
+---@type atoma_lib.Shared.API
+local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local inventory = apiShCfg.inventory
 
@@ -11,7 +11,7 @@ if inventory ~= invTypes.custom then
     return
 end
 
----@type REC_Utils.Client.Modules.Inventory
+---@type atoma_utils.Client.Modules.Inventory
 ---@diagnostic disable-next-line: missing-fields
 local CUSTOM_INVENTORY = {}
 

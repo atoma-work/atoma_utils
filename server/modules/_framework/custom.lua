@@ -4,12 +4,12 @@
 ---     fallback when no framework is detected, fill it in for your own framework
 ---]]
 
----@type REC_Library.Shared.API
-local shApi = require "@REC_Library.shared.sh_api"
+---@type atoma_lib.Shared.API
+local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local framework = apiShCfg.framework
 
-local ready = require "@REC_Utils.server.modules._framework._ready"
+local ready = require "@atoma_utils.server.modules._framework._ready"
 
 local apiShEnums = shApi.Enums
 local frameworkTypes = apiShEnums.FrameworkTypes
@@ -18,7 +18,7 @@ if framework ~= frameworkTypes.custom then
     return
 end
 
----@type REC_Utils.Server.Modules.Framework
+---@type atoma_utils.Server.Modules.Framework
 ---@diagnostic disable-next-line: missing-fields
 local CUSTOM = {}
 
@@ -29,7 +29,7 @@ CUSTOM.getResourceName, CUSTOM.isReady, CUSTOM.waitUntilReady = ready(nil)
 ---]]
 function CUSTOM:getPlayers()
 
-    ---@type REC_Utils.Server.Modules.Framework.GetPlayers.Return[]
+    ---@type atoma_utils.Server.Modules.Framework.GetPlayers.Return[]
     local players = {}
 
     -- collect every player from your framework here
@@ -194,7 +194,7 @@ end
 ---]]
 function CUSTOM:getGangs()
 
-    ---@type table<string, REC_Utils.Server.Modules.Framework.GetJobs.Return>
+    ---@type table<string, atoma_utils.Server.Modules.Framework.GetJobs.Return>
     local gangs = {}
 
     -- fill in the gang list from your framework here
@@ -208,7 +208,7 @@ end
 ---]]
 function CUSTOM:getJobs()
 
-    ---@type table<string, REC_Utils.Server.Modules.Framework.GetJobs.Return>
+    ---@type table<string, atoma_utils.Server.Modules.Framework.GetJobs.Return>
     local jobs = {}
 
     -- fill in the job list from your framework here
@@ -292,7 +292,7 @@ end
 ---     The handler expects a normalized change, see the MoneyChange class in annotations.lua.
 ---]]
 function CUSTOM:setOnMoneyChange(onMoneyChange)
-    print("^3[REC_Utils] custom framework has no money change hook wired up, flow tracking stays empty^0")
+    print("^3[atoma_utils] custom framework has no money change hook wired up, flow tracking stays empty^0")
 end
 
 

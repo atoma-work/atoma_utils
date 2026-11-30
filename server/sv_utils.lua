@@ -1,11 +1,11 @@
 
----@type REC_Library.Server.API, REC_Library.Shared.API
-local svApi, shApi = require "@REC_Library.server.sv_api", require "@REC_Library.shared.sh_api"
+---@type atoma_lib.Server.API, atoma_lib.Shared.API
+local svApi, shApi = require "@atoma_lib.server.sv_api", require "@atoma_lib.shared.sh_api"
 
----@type REC_Utils.Shared.Config, REC_Utils.Server.Config
-local shCfg, svCfg = require "@REC_Utils.config.sh_config", require "@REC_Utils.config.sv_config"
+---@type atoma_utils.Shared.Config, atoma_utils.Server.Config
+local shCfg, svCfg = require "@atoma_utils.config.sh_config", require "@atoma_utils.config.sv_config"
 
----@class REC_Utils.Server.Utils
+---@class atoma_utils.Server.Utils
 local utils = {}
 
 

@@ -1,5 +1,5 @@
 
----@type REC_Utils.Locales
+---@type atoma_utils.Locales
 return {
 
     

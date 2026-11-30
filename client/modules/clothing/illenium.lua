@@ -1,6 +1,6 @@
 
----@type REC_Library.Shared.API
-local shApi = require "@REC_Library.shared.sh_api"
+---@type atoma_lib.Shared.API
+local shApi = require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 local clothing = apiShCfg.clothing
 
@@ -11,10 +11,10 @@ if clothing ~= clothingTypes.illenium then
     return
 end
 
----@type REC_Utils.Shared.Events
-local events = require "@REC_Utils.shared.sh_event"
+---@type atoma_utils.Shared.Events
+local events = require "@atoma_utils.shared.sh_event"
 
----@type REC_Utils.Client.Modules.Clothing
+---@type atoma_utils.Client.Modules.Clothing
 ---@diagnostic disable-next-line: missing-fields
 local ILLENIUM_CLOTHING = {}
 

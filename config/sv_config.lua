@@ -1,5 +1,5 @@
 
----@class REC_Utils.Server.Config
+---@class atoma_utils.Server.Config
 local config = {}
 
 

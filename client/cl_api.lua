@@ -1,58 +1,58 @@
 
----@type REC_Library.Client.API, REC_Library.Shared.API
-local clApi, shApi = require "@REC_Library.client.cl_api", require "@REC_Library.shared.sh_api"
+---@type atoma_lib.Client.API, atoma_lib.Shared.API
+local clApi, shApi = require "@atoma_lib.client.cl_api", require "@atoma_lib.shared.sh_api"
 local apiShCfg = shApi.Config
 
----@class REC_Utils.Client.Api
+---@class atoma_utils.Client.Api
 local api = {
 
-    ---@type REC_Utils.Client.Modules.Framework
-    Framework = require ("@REC_Utils.client.modules._framework." .. apiShCfg.framework),
+    ---@type atoma_utils.Client.Modules.Framework
+    Framework = require ("@atoma_utils.client.modules._framework." .. apiShCfg.framework),
 
     Dev = {
 
-        ---@type REC_Utils.Client.Modules.Dev.EntityPlacer
-        EntityPlacer = require "@REC_Utils.client.modules.dev.entityplacer",
+        ---@type atoma_utils.Client.Modules.Dev.EntityPlacer
+        EntityPlacer = require "@atoma_utils.client.modules.dev.entityplacer",
 
-        ---@type REC_Utils.Client.Modules.Dev.EntityPlacerConfigBuilder
-        EntityPlacerConfigBuilder = require "@REC_Utils.client.modules.dev.entityplacerConfigBuilder",
+        ---@type atoma_utils.Client.Modules.Dev.EntityPlacerConfigBuilder
+        EntityPlacerConfigBuilder = require "@atoma_utils.client.modules.dev.entityplacerConfigBuilder",
     },
 
-    ---@type REC_Utils.Client.Modules.Inventory
-    Inventory = require ("@REC_Utils.client.modules.inventory." .. apiShCfg.inventory),
+    ---@type atoma_utils.Client.Modules.Inventory
+    Inventory = require ("@atoma_utils.client.modules.inventory." .. apiShCfg.inventory),
 
     Target = {
 
-        ---@type REC_Utils.Client.Modules.Target
-        Target = require ("@REC_Utils.client.modules.target." .. apiShCfg.target),
+        ---@type atoma_utils.Client.Modules.Target
+        Target = require ("@atoma_utils.client.modules.target." .. apiShCfg.target),
 
-        ---@type REC_Utils.Client.Modules.Target.TargetOptionsConfigBuilder
-        OptionConfigBuilder = require "@REC_Utils.client.modules.target._configBuilder"
+        ---@type atoma_utils.Client.Modules.Target.TargetOptionsConfigBuilder
+        OptionConfigBuilder = require "@atoma_utils.client.modules.target._configBuilder"
     },
 
-    ---@type REC_Utils.Client.Modules.Medical
-    Medical = require ("@REC_Utils.client.modules.medical." .. apiShCfg.medical),
+    ---@type atoma_utils.Client.Modules.Medical
+    Medical = require ("@atoma_utils.client.modules.medical." .. apiShCfg.medical),
 
-    ---@type REC_Utils.Client.Modules.VehicleFuel
-    VehicleFuel = require ("@REC_Utils.client.modules.vehiclefuel." .. apiShCfg.vehiclefuel),
+    ---@type atoma_utils.Client.Modules.VehicleFuel
+    VehicleFuel = require ("@atoma_utils.client.modules.vehiclefuel." .. apiShCfg.vehiclefuel),
 
-    ---@type REC_Utils.Client.Modules.Notify
-    Notify = require ("@REC_Utils.client.modules.notify." .. apiShCfg.notify),
+    ---@type atoma_utils.Client.Modules.Notify
+    Notify = require ("@atoma_utils.client.modules.notify." .. apiShCfg.notify),
 
-    ---@type REC_Utils.Client.Modules.Status
-    Status = require ("@REC_Utils.client.modules.status." .. apiShCfg.framework),
+    ---@type atoma_utils.Client.Modules.Status
+    Status = require ("@atoma_utils.client.modules.status." .. apiShCfg.framework),
 
-    ---@type REC_Utils.Client.Modules.Clothing
-    Clothing = require ("@REC_Utils.client.modules.clothing." .. apiShCfg.clothing),
+    ---@type atoma_utils.Client.Modules.Clothing
+    Clothing = require ("@atoma_utils.client.modules.clothing." .. apiShCfg.clothing),
 
-    ---@type REC_Utils.Client.Modules.NameTag
-    NameTag = require ("@REC_Utils.client.modules.nametag." .. apiShCfg.nametag),
+    ---@type atoma_utils.Client.Modules.NameTag
+    NameTag = require ("@atoma_utils.client.modules.nametag." .. apiShCfg.nametag),
 
-    ---@type REC_Utils.Client.Modules.Raycast
-    Raycast = require "@REC_Utils.client.modules.raycast",
+    ---@type atoma_utils.Client.Modules.Raycast
+    Raycast = require "@atoma_utils.client.modules.raycast",
 
-    ---@type REC_Utils.Client.Modules.HelpText
-    HelpText = require "@REC_Utils.client.modules.helptext"
+    ---@type atoma_utils.Client.Modules.HelpText
+    HelpText = require "@atoma_utils.client.modules.helptext"
 }
 
 return api
